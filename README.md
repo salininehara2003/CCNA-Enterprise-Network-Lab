@@ -19,18 +19,6 @@ The main objective is to apply theoretical CCNA concepts to a realistic enterpri
 - Configure network security using Access Control Lists.
 - Practice network troubleshooting and verification.
 
-## 🏗️ Network Architecture
-
-The simulated enterprise network includes the following locations:
-
-| Location | Description |
-|---|---|
-| Colombo | Head Office and Central Data Centre |
-| Kandy | Branch Office |
-| Galle | Branch Office |
-| ISP Network | Simulated Internet connectivity |
-
-Each location contains networking devices such as routers, switches, and end devices to simulate a realistic enterprise environment.
 
 ## 🛠️ Technologies and Tools
 
