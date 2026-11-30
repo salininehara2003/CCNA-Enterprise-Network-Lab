@@ -1,177 +1,149 @@
-CCNA Mega Lab – Enterprise Network Design and Configuration
+# CCNA Mega Lab – Enterprise Network Design and Configuration
+
+## 📌 Project Overview
+
+The **CCNA Mega Lab** is a practical enterprise networking project developed using Cisco Packet Tracer. It focuses on designing, implementing, configuring, and troubleshooting a multi-site enterprise network environment.
+
+This project demonstrates practical knowledge of Cisco networking technologies, including routing, switching, VLAN segmentation, WAN connectivity, network security, and redundancy mechanisms.
+
+The main objective is to apply theoretical CCNA concepts to a realistic enterprise network infrastructure.
+
+## 🎯 Project Objectives
+
+- Design and implement a multi-site enterprise network topology.
+- Configure VLANs and trunk links for network segmentation.
+- Implement inter-VLAN routing.
+- Configure static and dynamic routing protocols.
+- Establish communication between geographically distributed branches.
+- Implement network redundancy and high availability.
+- Configure network security using Access Control Lists.
+- Practice network troubleshooting and verification.
+
+## 🏗️ Network Architecture
+
+The simulated enterprise network includes the following locations:
+
+| Location | Description |
+|---|---|
+| Colombo | Head Office and Central Data Centre |
+| Kandy | Branch Office |
+| Galle | Branch Office |
+| ISP Network | Simulated Internet connectivity |
+
+Each location contains networking devices such as routers, switches, and end devices to simulate a realistic enterprise environment.
+
+## 🛠️ Technologies and Tools
+
+| Technology | Purpose |
+|---|---|
+| Cisco Packet Tracer 9.0 | Network simulation |
+| VLANs | Network segmentation |
+| Inter-VLAN Routing | Communication between VLANs |
+| Static Routing | Manual route configuration |
+| OSPF | Dynamic routing |
+| EIGRP | Dynamic routing |
+| DHCP | Automatic IP address allocation |
+| NAT / PAT | Network address translation |
+| ACLs | Network traffic filtering |
+| STP / RSTP | Loop prevention |
+| EtherChannel | Link aggregation |
+| HSRP / VRRP | Gateway redundancy |
+
+## ⚙️ Key Implementations
+
+### 1. VLAN Configuration
+- Created VLANs for different departments.
+- Assigned switch ports to appropriate VLANs.
+- Configured trunk links between switches.
+- Implemented VLAN segmentation.
+
+### 2. Inter-VLAN Routing
+- Configured communication between different VLANs.
+- Implemented router-on-a-stick and/or Layer 3 switching where applicable.
+
+### 3. Routing Configuration
+- Configured static routing.
+- Implemented dynamic routing protocols.
+- Explored OSPF and EIGRP.
+- Verified routing table entries and network connectivity.
+
+### 4. WAN Connectivity
+- Established communication between head office and branch offices.
+- Configured routing between multiple sites.
+- Simulated ISP connectivity.
+
+### 5. Network Redundancy
+- Configured Spanning Tree Protocol.
+- Explored Rapid Spanning Tree Protocol.
+- Implemented EtherChannel.
+- Explored first-hop redundancy mechanisms.
+
+### 6. Network Security
+- Configured Standard and Extended ACLs.
+- Implemented NAT/PAT.
+- Applied basic network traffic filtering policies.
+
+### 7. Network Services
+- Configured DHCP services.
+- Implemented automatic IP address allocation.
+- Tested connectivity between different network segments.
+
+## 🧪 Testing and Verification
+
+Network configurations are verified using Cisco IOS commands.
+
+| Command | Purpose |
+|---|---|
+| `show ip interface brief` | Check interface status |
+| `show ip route` | Verify routing table |
+| `show vlan brief` | Verify VLAN configuration |
+| `show interfaces trunk` | Check trunk links |
+| `show ip ospf neighbor` | Verify OSPF neighbors |
+| `show etherchannel summary` | Check EtherChannel |
+| `show spanning-tree` | Verify STP |
+| `show access-lists` | Verify ACL configurations |
+| `ping` | Test network connectivity |
+| `tracert` | Trace packet paths |
 
-📌 Project Overview
 
-The CCNA Mega Lab is a comprehensive enterprise network simulation project developed using Cisco Packet Tracer 9.0. The project focuses on designing, configuring, and troubleshooting a multi-site enterprise network by implementing fundamental and advanced networking concepts covered in the Cisco CCNA curriculum.
+## 📚 Learning Outcomes
 
-The lab simulates a realistic enterprise network environment with multiple departments, VLAN segmentation, inter-VLAN communication, dynamic routing, WAN connectivity, and network redundancy.
+- Practical experience in enterprise network design.
+- Understanding Cisco router and switch configurations.
+- Knowledge of VLANs and inter-VLAN routing.
+- Experience with static and dynamic routing.
+- Understanding WAN connectivity.
+- Knowledge of network security and redundancy.
+- Improved network troubleshooting skills.
 
-🎯 Project Objectives
+## 🚀 Future Improvements
 
-Design a scalable enterprise network topology.
+- Integrate network monitoring solutions.
+- Explore network automation using Python.
+- Implement advanced network security configurations.
+- Expand the network with additional branch offices.
+- Explore more advanced enterprise networking technologies.
 
-Implement VLANs for network segmentation.
+## 💻 Project Details
 
-Configure inter-VLAN routing for communication between departments.
+| Category | Details |
+|---|---|
+| Project Name | CCNA Mega Lab |
+| Domain | Computer Networking |
+| Tool | Cisco Packet Tracer 9.0 |
+| Focus Area | Routing and Switching |
+| Project Type | Practical Networking Project |
 
-Implement dynamic routing protocols.
+## 👩‍💻 Author
 
-Establish WAN connectivity between multiple sites.
+**Salini Nehara**
 
-Configure network redundancy and improve availability.
+Undergraduate – Bachelor of Information and Communication Technology (Hons)  
+Faculty of Technology  
+University of Sri Jayewardenepura
 
-Implement network security using Access Control Lists (ACLs).
+**Area of Interest:** Network Engineering | Computer Networking | Cybersecurity
 
-Practice network troubleshooting and verification.
+---
 
-🛠️ Technologies and Tools
 
-Technology
-
-Purpose
-
-Cisco Packet Tracer 9.0
-
-Network simulation
-
-Cisco Routers
-
-Routing and WAN connectivity
-
-Cisco Switches
-
-LAN connectivity and VLAN management
-
-VLANs
-
-Network segmentation
-
-Inter-VLAN Routing
-
-Communication between VLANs
-
-OSPF / EIGRP
-
-Dynamic routing
-
-Static Routing
-
-Manual route configuration
-
-DHCP
-
-Automatic IP address allocation
-
-NAT / PAT
-
-Network address translation
-
-ACLs
-
-Traffic filtering and access control
-
-STP / RSTP
-
-Layer 2 loop prevention
-
-EtherChannel
-
-Link aggregation
-
-HSRP / VRRP
-
-Gateway redundancy
-
-🏗️ Network Architecture
-
-The simulated enterprise network consists of:
-
-Head Office – Colombo: Central network infrastructure and data centre.
-
-Branch Office – Kandy: Remote branch network.
-
-Branch Office – Galle: Remote branch network.
-
-Internet Connectivity: Simulated ISP connections for external connectivity.
-
-Data Centre: Centralized servers and network services.
-
-Each site contains routers, switches, and end devices connected through an appropriate network architecture.
-
-⚙️ Key Implementations
-
-1. VLAN Configuration
-
-Created multiple VLANs for departmental segmentation.
-
-Assigned switch ports to appropriate VLANs.
-
-Configured trunk links between switches.
-
-2. Inter-VLAN Routing
-
-Implemented communication between different VLANs.
-
-Configured router-on-a-stick or Layer 3 routing where applicable.
-
-3. Routing Configuration
-
-Configured static and dynamic routing.
-
-Implemented OSPF and EIGRP routing concepts.
-
-Established communication between different network segments.
-
-4. WAN Connectivity
-
-Connected geographically distributed branch offices.
-
-Configured routing between headquarters and branch networks.
-
-Simulated ISP connectivity.
-
-5. Network Redundancy
-
-Implemented STP/RSTP to prevent Layer 2 switching loops.
-
-Configured EtherChannel for link aggregation.
-
-Explored first-hop redundancy mechanisms.
-
-6. Network Security
-
-Implemented Standard and Extended ACLs.
-
-Configured NAT/PAT for address translation.
-
-Applied basic network access control policies.
-
-7. Network Services
-
-Configured DHCP for automatic IP address assignment.
-
-Verified connectivity between network devices.
-
-Tested communication across different network segments.
-
-🧪 Testing and Verification
-
-The following commands and tools are used to verify network configurations:
-
-ping – Test connectivity between devices.
-
-tracert – Identify the path taken by packets.
-
-show ip route – Verify routing table entries.
-
-show vlan brief – Verify VLAN configurations.
-
-show interfaces trunk – Verify trunk connections.
-
-show ip ospf neighbor – Verify OSPF neighbor relationships.
-
-show etherchannel summary – Verify EtherChannel status.
-
-show spanning-tree – Verify STP operation.
-
-show access-lists – Verify ACL configurations.
